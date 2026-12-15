@@ -30,7 +30,7 @@
             <dependency>
                 <groupId>org.mongodb</groupId>
                 <artifactId>mongodb-driver-bom</artifactId>
-                <version>5.11.0</version>
+                <version>5.13.0</version>
                 <type>pom</type>
                 <scope>import</scope>
             </dependency>
@@ -43,7 +43,7 @@
         <dependency>
             <groupId>net.dv8tion</groupId>
             <artifactId>JDA</artifactId>
-            <version>6.5.0</version>
+            <version>6.7.0</version>
         </dependency>
         <!--  https://github.com/cdimascio/dotenv-java  -->
         <dependency>
@@ -61,7 +61,7 @@
         <dependency>
             <groupId>com.fathzer</groupId>
             <artifactId>javaluator</artifactId>
-            <version>3.0.6</version>
+            <version>3.0.9</version>
         </dependency>
         <!-- https://mongodb.github.io/mongo-java-driver -->
         <dependency>
@@ -90,7 +90,7 @@
         <dependency>
             <groupId>com.squareup.okhttp3</groupId>
             <artifactId>okhttp</artifactId>
-            <version>5.5.0</version>
+            <version>5.5.1</version>
         </dependency>
 
         <dependency>
@@ -102,7 +102,7 @@
         <dependency>
             <groupId>ch.qos.logback</groupId>
             <artifactId>logback-classic</artifactId>
-            <version>1.6.3</version>
+            <version>1.6.6</version>
         </dependency>
     </dependencies>
     <build>
