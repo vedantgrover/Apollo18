@@ -5,7 +5,6 @@ import com.freyr.apollo18.commands.Category;
 import com.freyr.apollo18.commands.Command;
 import com.freyr.apollo18.util.embeds.EmbedColor;
 import com.freyr.apollo18.util.embeds.EmbedUtils;
-import com.neovisionaries.i18n.LanguageCode;
 import net.dv8tion.jda.api.EmbedBuilder;
 import net.dv8tion.jda.api.events.interaction.command.SlashCommandInteractionEvent;
 import net.dv8tion.jda.api.interactions.commands.OptionType;
@@ -54,12 +53,12 @@ public class TranslateCommand extends Command {
         String userLanguage = event.getOption("language").getAsString();
         String text = event.getOption("text").getAsString();
 
-        LanguageCode[] languageCodes = LanguageCode.values();
-
         String language = "";
-        for (LanguageCode code : languageCodes) {
-            if (code.getName().equalsIgnoreCase(userLanguage)) {
-                language = code.toString();
+        for (String isoLanguage : Locale.getISOLanguages()) {
+            Locale locale = Locale.forLanguageTag(isoLanguage);
+            if (locale.getDisplayLanguage(Locale.ENGLISH).equalsIgnoreCase(userLanguage)) {
+                language = isoLanguage;
+                break;
             }
         }
 
